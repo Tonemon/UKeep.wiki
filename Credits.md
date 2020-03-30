@@ -6,4 +6,4 @@ Login page background - https://unsplash.com/photos/XgeZu2jBaVI
 
 Dashboard Template - https://startbootstrap.com/themes/sb-admin-2/ (customized)
 
-Nice select radio buttons - https://bootsnipp.com/snippets/xngm (customized)
+Card acting as radio button - https://bootsnipp.com/snippets/xngm (customized)
